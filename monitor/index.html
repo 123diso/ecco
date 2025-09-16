@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monitor</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="screen1">
+    <h2>Monitor</h2>
+    <div>
+      <strong>Jugador 1:</strong> <span id="p1-status">Desconectado</span> |
+      <strong>Jugador 2:</strong> <span id="p2-status">Desconectado</span>
+    </div>
+
+    <div class="board">
+      <div>
+        <h3>J1</h3>
+        <div id="p1-choice" class="big">-</div>
+      </div>
+      <div class="vs">VS</div>
+      <div>
+        <h3>J2</h3>
+        <div id="p2-choice" class="big">-</div>
+      </div>
+    </div>
+
+    <h2 id="result">Esperando jugadores…</h2>
+
+    <div class="scores">
+      <span>J1: <b id="s1">0</b></span>
+      <span>J2: <b id="s2">0</b></span>
+    </div>
+  </div>
+
+  <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
+
